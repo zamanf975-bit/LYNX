@@ -1,0 +1,6 @@
+water=int("250")
+herbs=float(4)
+essence=int(3.5)
+print(water)
+print(herbs)
+print(essence)
